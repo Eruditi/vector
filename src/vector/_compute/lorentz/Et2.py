@@ -36,7 +36,7 @@ from vector._methods import (
 
 
 def xy_z_t(lib, x, y, z, t):
-    pt2 = x**2 + y**2
+    pt2 = lib.sqrt(x**2 + y**2) ** 2
     return t**2 * pt2 / (pt2 + z**2)
 
 
@@ -62,7 +62,7 @@ def xy_eta_tau(lib, x, y, eta, tau):
 
 
 def rhophi_z_t(lib, rho, phi, z, t):
-    pt2 = rho**2
+    pt2 = lib.sqrt(rho**2) ** 2
     return t**2 * pt2 / (pt2 + z**2)
 
 
